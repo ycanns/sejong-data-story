@@ -1,0 +1,6 @@
+# Publish the self-contained visualizations without standalone data files.
+exclude:
+  - "*.csv"
+  - "*.json"
+  - "*.bundle"
+  - "*.zip"

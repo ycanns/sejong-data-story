@@ -1,0 +1,5 @@
+# Do not commit data exports, verification files or Git backups.
+*.[cC][sS][vV]
+*.[jJ][sS][oO][nN]
+*.bundle
+*.zip
